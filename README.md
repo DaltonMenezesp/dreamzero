@@ -272,3 +272,18 @@ For issues and questions:
 - Verify your checkpoint is compatible with this release
 
 [![Star History Chart](https://api.star-history.com/svg?repos=dreamzero0/dreamzero&type=Date)](https://star-history.com/#dreamzero0/dreamzero&Date)
+
+
+## FAQ
+
+**Q: Is dreamzero free for commercial use?**
+A: Yes! dreamzero is licensed under the MIT License — do whatever you want.
+
+**Q: Which Java versions are supported?**
+A: Java 17 (LTS) and Java 21 (LTS). Older versions are not supported.
+
+**Q: Can I use dreamzero with PostgreSQL instead of MySQL?**
+A: Absolutely. dreamzero uses Spring Data JPA — any Hibernate-supported DB works.
+
+**Q: Where do I ask more questions?**
+A: Open a GitHub Issue or join our [Discord](https://discord.gg/dreamzero).
